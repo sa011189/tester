@@ -1,3 +1,5 @@
+#EXTM3U x-tvg-url="https://github.com/mitthu786/tvepg/raw/refs/heads/main/tataplay/epg.xml.gz"
+
 #EXTINF:-1 tvg-id="sports18.in" tvg-name="##### HINDI - GENERAL #####" tvg-logo="https://go4.pw/FLAGS/flag_india.png" group-title="AS | IN | HINDI",##### HINDI - GENERAL #####
 http://rqxuk.4-k.vg:80/9SR74X6/365UJ3X/72133
 #EXTINF:-1 tvg-id="sports18.in" tvg-name="HINDI - ABP MAJHA MARATHI HD" tvg-logo="https://go4.pw/India/ABP_NEWS .png" group-title="AS | IN | HINDI",HINDI - ABP MAJHA MARATHI HD
