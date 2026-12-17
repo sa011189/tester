@@ -110,24 +110,28 @@ http://skytv4k.org:8080/fmol5vEPIW/ouaRnEzDf6/16018
 #http://xtv.ooo:8080/6846422/5724373/66168
 #http://tv.cloudcdn.me/live.ts?channelId=161&uid=2498&deviceMac=00:1A:79:A8:9C:32
 #http://103.229.254.25:7001/play/a0a1/index.m3u8
-http://skytv4k.org:8080/fmol5vEPIW/ouaRnEzDf6/17854
+#http://skytv4k.org:8080/fmol5vEPIW/ouaRnEzDf6/17854
+http://rqxuk.4-k.vg:80/9SR74X6/365UJ3X/1020700
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Colors.png"group-title="Hindi Entertainment",Colors HD UK
 #http://watchindia.net:8880/52323/64902/3738
 #http://dottv.xyz:80/Jude100/13R8ANM/1052466
-http://59.103.38.46:8000/play/a00b/index.m3u8
+http://rqxuk.4-k.vg:80/9SR74X6/365UJ3X/72156
 
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Colors.png"group-title="Hindi Entertainment",Colors HD US
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Colors.png"group-title="Hindi Entertainment",Colors HD
 #http://watchindia.net:8880/52323/64902/3739
 #http://dottv.xyz:80/Jude100/13R8ANM/510530
+http://rqxuk.4-k.vg:80/9SR74X6/365UJ3X/808857
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Colors.png"group-title="Hindi Entertainment",Colors HD
 #http://watchindia.net:8880/52323/64902/3737
 #https://mysouq1.com:443/live/76631957/10205687/219.ts
+http://tv.cloudcdn.me:80/live.ts?channelId=161&uid=1111&deviceMac=00:1A:79:0A:3B:2D
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Colors.png"group-title="Hindi Entertainment",Colors HD 4K
 #http://watchindia.net:8880/52323/64902/3737
-http://skytv4k.org:8080/fmol5vEPIW/ouaRnEzDf6/17952
+#http://skytv4k.org:8080/fmol5vEPIW/ouaRnEzDf6/17952
+http://rqxuk.4-k.vg:80/9SR74X6/365UJ3X/1020699
 
 #EXTINF:-1 tvg-id="ts52" tvg-logo="https://raw.githubusercontent.com/subirkumarpaul/Logo/main/Colors.png"group-title="Hindi Entertainment",Colors HD
 #http://tv.cloudcdn.me/live.ts?channelId=160&uid=2498&deviceMac=00:1A:79:A8:9C:32
